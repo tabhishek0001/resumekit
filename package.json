@@ -1,0 +1,9 @@
+{
+  "name": "resumekit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-first browser resume builder and keyword checker",
+  "scripts": {
+    "check": "node --check assets/js/app.js && node tests/seo-contract.test.js"
+  }
+}
