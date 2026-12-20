@@ -1,5 +1,7 @@
 # ResumeKit
 
+A Doc Sansar browser tool for building professional resumes and reviewing job-description keyword overlap.
+
 A privacy-first, browser-based resume builder and basic ATS keyword checker.
 
 ## Use
@@ -26,3 +28,13 @@ node --check assets/js/app.js
 ```
 
 See [PRODUCT-SPEC.md](PRODUCT-SPEC.md) and [tests/TEST-PLAN.md](tests/TEST-PLAN.md).
+
+
+## Search landing pages
+
+- [Resume builder](/tools/resume-builder/)
+- [ATS keyword checker](/tools/ats-keyword-checker/)
+- [Fresher resume builder](/tools/fresher-resume-builder/)
+- [Student resume builder](/tools/student-resume-builder/)
+
+Landing pages use unique titles, descriptions, canonical paths, Open Graph metadata and WebApplication structured data. Add absolute sitemap URLs only after the production hostname is confirmed.
